@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Card</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f8f4ff;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+        .card{
+            width:320px;
+            background:white;
+            border:2px solid #d9d2ff;
+            padding:20px;
+            margin:20px;
+            border-radius:15px;
+            text-align:center;
+            box-sizing:border-box;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+        .card img{
+            width:100%;
+            border-radius:10px;
+        }
+        .price{
+            color:#7c6ee6;
+            font-size:24px;
+            font-weight:bold;
+        }
+        button{
+            background:#7c6ee6;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        button:hover{
+            background:#5f52d6;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="laptop.jpg" alt="Laptop">
+        <h2>Premium Laptop</h2>
+        <p>
+            High-performance laptop suitable for coding,
+            design, and daily productivity tasks.
+        </p>
+        <p class="price">₹55,999</p>
+        <button>Buy Now</button>
+    </div>
+</body>
+</html>
+
