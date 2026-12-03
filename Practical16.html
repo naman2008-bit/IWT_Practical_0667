@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Pseudo Elements</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f8f4ff;
+            text-align:center;
+            padding:50px;
+        }
+        h1{
+            color:#7c6ee6;
+        }
+        .card{
+            width:400px;
+            margin:auto;
+            background:white;
+            padding:20px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+        /* Pseudo Class */
+        button:hover{
+            background:#5f52d6;
+            transform:scale(1.05);
+        }
+        /* Pseudo Class */
+        input:focus{
+            border:2px solid #7c6ee6;
+            outline:none;
+        }
+        button{
+            background:#7c6ee6;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        input{
+            width:90%;
+            padding:10px;
+            margin:15px 0;
+        }
+        /* Pseudo Element */
+        h2::before{
+            content:"🌸 ";
+        }
+        /* Pseudo Element */
+        h2::after{
+            content:" 🌸";
+        }
+        p::first-letter{
+            font-size:25px;
+            color:#7c6ee6;
+            font-weight:bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pseudo Classes & Pseudo Elements</h1>
+    <div class="card">
+        <h2>Student Portal</h2>
+        <p>
+            This webpage demonstrates the use of CSS
+            pseudo-classes and pseudo-elements.
+        </p>
+        <input type="text" placeholder="Enter your name">
+        <br>
+        <button>Submit</button>
+    </div>
+</body>
+</html>
+
