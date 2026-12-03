@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+        body{
+            background:#f5f3ff;
+        }
+        header{
+            background:#6c63ff;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+        nav{
+            background:white;
+            padding:15px;
+            text-align:center;
+        }
+        nav a{
+            text-decoration:none;
+            color:#6c63ff;
+            margin:15px;
+            font-weight:bold;
+        }
+        .container{
+            width:80%;
+            margin:20px auto;
+        }
+        .card{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+        input, textarea{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+        button{
+            background:#6c63ff;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        .message{
+            color:green;
+            margin-top:10px;
+        }
+        footer{
+            background:#6c63ff;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Chitkara Student Portal</h1>
+    <p>Namanpreet Kaur | 2610990667</p>
+</header>
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Profile</a>
+    <a href="#">Courses</a>
+    <a href="#">Contact</a>
+</nav>
+<div class="container">
+    <div class="card">
+        <h2>Student Information</h2>
+        <p>Name: Namanpreet Kaur</p>
+        <p>Roll No: 2610990667</p>
+        <p>Course: B.Tech CSE</p>
+        <p>Semester: 1st</p>
+    </div>
+    <div class="card">
+        <h2>Feedback Form</h2>
+        <form>
+            <input type="text" placeholder="Enter Name">
+            <input type="email" placeholder="Enter Email">
+            <textarea rows="4" placeholder="Enter Feedback"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <p class="message">Thank you for your valuable feedback.</p>
+    </div>
+</div>
+<footer>
+    © Chitkara University Student Portal
+</footer>
+</body>
+</html>
