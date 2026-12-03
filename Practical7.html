@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form with Validation</title>
+</head>
+<body>
+  <h1>Student Registration Portal</h1>
+  <form method="post">
+    <p>Full Name:
+      <input type="text" name="fullname" required minlength="3" maxlength="40"
+             pattern="[A-Za-z ]+" title="Only letters and spaces allowed">
+    </p>
+    <p>Email:
+      <input type="email" name="email" required placeholder="name@example.com">
+    </p>
+    <p>Password:
+      <input type="password" name="password" required minlength="8" maxlength="16"
+             pattern="(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z]).{8,16}"
+             title="8-16 characters with at least one digit, one lowercase and one uppercase letter">
+    </p>
+    <p>Mobile No.:
+      <input type="tel" name="mobile" required pattern="[6-9][0-9]{9}"
+             title="Enter a valid 10-digit mobile number">
+    </p>
+    <p>Date of Birth:
+      <input type="date" name="dob" required min="2000-01-01" max="2010-12-31">
+    </p>
+    <p>Age:
+      <input type="number" name="age" required min="16" max="30">
+    </p>
+    <p>Percentage in 12th:
+      <input type="number" name="percent" min="50" max="100" step="0.01" required>
+    </p>
+    <p>Gender:
+      <input type="radio" name="gender" value="male" required> Male
+      <input type="radio" name="gender" value="female"> Female
+    </p>
+    <p>Course:
+      <select name="course" required>
+        <option value="">--Select Course--</option>
+        <option value="cse">B.E. CSE</option>
+        <option value="ece">B.E. ECE</option>
+        <option value="me">B.E. Mechanical</option>
+      </select>
+    </p>
+    <p>Address:<br>
+      <textarea name="address" rows="4" cols="40" required minlength="10" maxlength="200"></textarea>
+    </p>
+    <p>Website:
+      <input type="url" name="website" placeholder="https://example.com">
+    </p>
+    <p>
+      <input type="checkbox" name="terms" required> I agree to the terms and conditions
+    </p>
+    <p>
+      <input type="submit" value="Register">
+      <input type="reset" value="Reset">
+    </p>
+  </form>
+</body>
+</html>
