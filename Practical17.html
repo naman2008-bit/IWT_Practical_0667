@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transforms, Transitions & Animations</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f8f4ff;
+            text-align:center;
+            padding:40px;
+        }
+        h1{
+            color:#7c6ee6;
+            margin-bottom:30px;
+        }
+        .image-box img{
+            width:300px;
+            border-radius:15px;
+            transition: transform 0.5s ease;
+        }
+        .image-box img:hover{
+            transform: scale(1.1) rotate(5deg);
+        }
+        .btn{
+            margin-top:30px;
+            padding:12px 25px;
+            border:none;
+            background:#7c6ee6;
+            color:white;
+            border-radius:8px;
+            cursor:pointer;
+            transition:background 0.5s;
+        }
+        .btn:hover{
+            background:#5f52d6;
+        }
+        .box{
+            width:100px;
+            height:100px;
+            background:#c9b6ff;
+            margin:40px auto;
+            border-radius:10px;
+            animation: moveBox 3s infinite;
+        }
+        @keyframes moveBox{
+            0%{
+                transform:translateX(0);
+            }
+            50%{
+                transform:translateX(200px);
+                background:#7c6ee6;
+            }
+            100%{
+                transform:translateX(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Animation Demo</h1>
+    <div class="image-box">
+        <img src="nature.jpg" alt="Nature Image">
+    </div>
+    <button class="btn">Hover Me</button>
+    <div class="box"></div>
+    <p>
+        This webpage demonstrates CSS Transform,
+        Transition and Animation effects.
+    </p>
+</body>
+</html>
+
