@@ -1,0 +1,14 @@
+.external{
+    color:blue;
+    font-size:18px;
+}
+.box{
+    background-color:#e6e0ff;
+    width:250px;
+    padding:20px;
+    text-align:center;
+    border:2px solid #7c6ee6;
+    margin-top:20px;
+    border-radius:10px;
+    font-weight:bold;
+}
