@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+        body{
+            background:#f8f4ff;
+        }
+        header{
+            background:#7c6ee6;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+        .container{
+            display:flex;
+            gap:20px;
+            padding:20px;
+        }
+        .news-card{
+            background:white;
+            flex:1;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 4px 8px rgba(0,0,0,0.1);
+        }
+        .news-card img{
+            width:100%;
+            height:220px;
+        }
+        .content{
+            padding:15px;
+        }
+        h2{
+            color:#7c6ee6;
+            margin-bottom:10px;
+        }
+        footer{
+            background:#7c6ee6;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+        /* Tablet */
+        @media (max-width:768px){
+            .container{
+                flex-direction:column;
+            }
+        }
+        /* Mobile */
+        @media (max-width:480px){
+            header h1{
+                font-size:24px;
+            }
+            .content{
+                font-size:14px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Daily News Portal</h1>
+</header>
+<div class="container">
+    <div class="news-card">
+        <img src="news.jpg" alt="News">
+        <div class="content">
+            <h2>Technology News</h2>
+            <p>
+                New advancements in Artificial Intelligence
+                continue to transform industries worldwide.
+            </p>
+        </div>
+    </div>
+    <div class="news-card">
+        <img src="campus.jpg" alt="Campus News">
+        <div class="content">
+            <h2>Campus Updates</h2>
+            <p>
+                Chitkara University announces new learning
+                initiatives for students and researchers.
+            </p>
+        </div>
+    </div>
+</div>
+<footer>
+    <p>Namanpreet Kaur | 2610990667</p>
+</footer>
+</body>
+</html>
+
