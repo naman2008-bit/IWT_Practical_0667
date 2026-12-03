@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu Using Flexbox</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+        body{
+            background:#f8f4ff;
+            padding:30px;
+        }
+        h1{
+            text-align:center;
+            color:#7c6ee6;
+            margin-bottom:30px;
+        }
+        .menu{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+        .card{
+            background:white;
+            width:280px;
+            padding:15px;
+            border-radius:15px;
+            text-align:center;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+        .card img{
+            width:100%;
+            height:180px;
+            border-radius:10px;
+        }
+        .price{
+            color:#7c6ee6;
+            font-size:22px;
+            font-weight:bold;
+            margin:10px 0;
+        }
+        button{
+            background:#7c6ee6;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        button:hover{
+            background:#5f52d6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Food Menu</h1>
+    <div class="menu">
+        <div class="card">
+            <img src="pizza.jpg" alt="Pizza">
+            <h2>Cheese Pizza</h2>
+            <p>Delicious pizza loaded with cheese and veggies.</p>
+            <p class="price">₹299</p>
+            <button>Order Now</button>
+        </div>
+        <div class="card">
+            <img src="burger.jpg" alt="Burger">
+            <h2>Veg Burger</h2>
+            <p>Crispy patty with fresh vegetables and sauces.</p>
+            <p class="price">₹149</p>
+            <button>Order Now</button>
+        </div>
+        <div class="card">
+            <img src="pasta.jpg" alt="Pasta">
+            <h2>White Sauce Pasta</h2>
+            <p>Creamy pasta served with herbs and cheese.</p>
+            <p class="price">₹249</p>
+            <button>Order Now</button>
+        </div>
+    </div>
+</body>
+</html>
