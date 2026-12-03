@@ -1,0 +1,32 @@
+Software Requirements
+Visual Studio Code
+Git
+GitHub Account
+Web Browser
+Procedure / Steps
+Create and test the static website using HTML, CSS, and Bootstrap.
+Optimize the website by removing unnecessary files and checking responsiveness.
+Sign in to your GitHub account.
+Click on New Repository and create a repository.
+Enter a repository name and make it Public.
+Upload all website files including:
+index.html
+style.css
+images folder
+other required resources
+Commit the uploaded files to the repository.
+Open the repository Settings.
+Navigate to Pages from the left menu.
+Under Source, select Deploy from a Branch.
+Choose the main branch and root folder.
+Click Save.
+Wait for GitHub Pages to generate the website URL.
+Open the generated URL and verify that the website loads correctly.
+Test the deployed website on different screen sizes and browsers.
+Result
+
+The static website was successfully deployed on GitHub Pages. The repository was configured correctly, and the website became accessible through a public URL.
+
+Conclusion
+
+GitHub Pages provides a simple and free platform for hosting static websites. The deployment process helps in publishing and sharing web projects online efficiently.
