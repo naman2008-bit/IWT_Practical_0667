@@ -1,64 +1,153 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Student Portal</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>Campus Connect Portal</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
 <style>
+
 body{
-    background:#F8F4FF;
+    background:#faf5ff;
+    font-family:'Segoe UI',sans-serif;
 }
+
 .navbar{
-    background:#B8A1E3 !important;
+    background:#b497d6;
 }
+
+.hero{
+    background:#e8dcff;
+    padding:60px;
+    border-radius:20px;
+    margin-top:30px;
+    text-align:center;
+}
+
 .card{
     border:none;
-    border-radius:15px;
-    background:#FFFFFF;
+    border-radius:18px;
 }
+
 .btn-custom{
-    background:#9F86C0;
+    background:#9b7ede;
     color:white;
 }
+
+.footer{
+    background:#b497d6;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+
 </style>
 </head>
 
 <body>
 
-<nav class="navbar navbar-dark">
+<nav class="navbar navbar-expand-lg navbar-dark">
 <div class="container">
-<a class="navbar-brand" href="#">Student Portal</a>
+
+<a class="navbar-brand" href="#">Campus Connect</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+</ul>
+</div>
+
 </div>
 </nav>
 
-<div class="container mt-5">
-<div class="row">
+<div class="container">
 
-<div class="col-md-4">
-<div class="card shadow p-3">
-<h3>Namanpreet Kaur</h3>
-<p>B.Tech CSE</p>
-<button class="btn btn-custom">Profile</button>
-</div>
-</div>
+<div class="hero shadow">
 
-<div class="col-md-4">
-<div class="card shadow p-3">
-<h3>Attendance</h3>
-<p>92%</p>
-</div>
-</div>
+<h1>Welcome to Campus Connect</h1>
 
-<div class="col-md-4">
-<div class="card shadow p-3">
-<h3>CGPA</h3>
-<p>8.8</p>
-</div>
-</div>
+<p>
+Your one-stop platform for academic updates, student activities,
+upcoming workshops, club registrations, and campus announcements.
+Stay informed and connected with everything happening around the university.
+</p>
+
+<button class="btn btn-custom">Explore Activities</button>
 
 </div>
+
+<div class="row mt-5">
+
+<div class="col-md-4 mb-4">
+<div class="card shadow p-4">
+<h3>Latest Events</h3>
+<p>
+Join coding competitions, cultural fests,
+technical workshops, and guest lectures organized throughout the semester.
+</p>
 </div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card shadow p-4">
+<h3>Student Clubs</h3>
+<p>
+Explore Robotics Club, Coding Club,
+Photography Society, Music Club and Entrepreneurship Cell.
+</p>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card shadow p-4">
+<h3>Learning Resources</h3>
+<p>
+Access lecture notes, study material,
+practice assignments and academic resources anytime.
+</p>
+</div>
+</div>
+
+</div>
+
+<div class="card shadow p-4 mt-4">
+
+<h2>Register for Newsletter</h2>
+
+<form>
+
+<div class="mb-3">
+<input type="text" class="form-control" placeholder="Enter Your Name">
+</div>
+
+<div class="mb-3">
+<input type="email" class="form-control" placeholder="Enter Email">
+</div>
+
+<button class="btn btn-custom">Subscribe</button>
+
+</form>
+
+</div>
+
+</div>
+
+<div class="footer">
+Campus Connect Portal © 2026
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
