@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background:#f8f4ff;
+        }
+        header{
+            background:#7c6ee6;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+        nav{
+            background:white;
+            padding:15px;
+            text-align:center;
+        }
+        nav a{
+            text-decoration:none;
+            color:#7c6ee6;
+            margin:15px;
+            font-weight:bold;
+        }
+        main{
+            width:80%;
+            margin:auto;
+            padding:20px;
+        }
+        section{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+        img{
+            width:300px;
+            display:block;
+            margin:auto;
+            border-radius:10px;
+        }
+        label{
+            font-weight:bold;
+        }
+        input, textarea{
+            width:100%;
+            padding:10px;
+            margin-top:5px;
+            margin-bottom:15px;
+        }
+        button{
+            background:#7c6ee6;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        footer{
+            background:#7c6ee6;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Student Accessibility Portal</h1>
+    <p>Chitkara University</p>
+</header>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#profile">Profile</a>
+    <a href="#contact">Contact</a>
+</nav>
+<main>
+<section id="home">
+    <h2>Welcome</h2>
+    <img src="student.jpg"
+         alt="Student studying on a laptop">
+    <p>
+        This webpage demonstrates accessibility features
+        using semantic HTML elements and accessible form controls.
+    </p>
+</section>
+<section id="profile">
+    <h2>Student Information</h2>
+    <p><strong>Name:</strong> Namanpreet Kaur</p>
+    <p><strong>Roll No:</strong> 2610990667</p>
+    <p><strong>Course:</strong> B.Tech CSE</p>
+    <p><strong>Semester:</strong> 1st Semester</p>
+</section>
+<section id="contact">
+    <h2>Contact Form</h2>
+    <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name">
+        <label for="email">Email Address</label>
+        <input type="email" id="email">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+</main>
+<footer>
+    <p>Developed by Namanpreet Kaur | 2610990667</p>
+</footer>
+</body>
+</html>
