@@ -1,0 +1,23 @@
+A. Client–Server Architecture — Explanation
+Client–Server architecture divides work between two roles: the client (web browser), which sends requests, and the server, which stores and returns the requested resources. The steps below are what to note down/perform in the practical.
+•	Client: the browser (Chrome/Firefox/Edge) that sends requests and renders the response for the user.
+•	Server: the remote machine hosting the website’s files/database, which listens for and replies to requests.
+•	Communication: happens over the Internet using the HTTP/HTTPS protocol.
+•	Flow: URL entered → browser sends HTTP request → server processes it → server sends HTTP response → browser renders the page.
+B. Steps to Observe HTTP Requests/Responses (to perform and note)
+•	Open a browser and navigate to any website, e.g., https://www.amazon.in.
+•	Open Developer Tools: press F12 or Ctrl+Shift+I, or right-click → Inspect.
+•	Click the ‘Network’ tab, then reload the page (Ctrl+R) so requests are captured.
+•	Click on the main document request (the first entry) to open its details pane.
+•	Under ‘Headers’, note the Request Method (GET), the Status Code (200 OK), and the Request/Response headers.
+•	Under ‘Response’ or ‘Preview’, view the raw HTML content returned by the server.
+C. Sample Observation Table
+Parameter	Request	Response
+Method	GET	-
+Status Code	-	200 OK
+Content-Type	-	text/html; charset=UTF-8
+Headers Sent	Host, User-Agent, Accept	-
+Headers Received	-	Content-Type, Content-Length, Server
+
+ 
+Browser DevTools → Network tab showing captured HTTP requests and their response status (200 OK) for the Amazon India website.
